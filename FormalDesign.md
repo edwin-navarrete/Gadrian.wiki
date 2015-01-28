@@ -80,6 +80,3 @@ premium), reducción del tiempo para recuperar habilidades (Boosters) y superar 
 pérdida de vidas.
 Los logros excepcionales son premiados en la economía virtual del juego con semillas que pueden
 ser usada para recuperar inmediatamente habilidades.
-# Production
-## Project Scope
-## Schedule
