@@ -1,5 +1,5 @@
 # **Welcome to the Gadrian wiki!**
 
 * [Pitch Document](Design)
-* [GDD](FormalDesign)
+* [Game Design Document](FormalDesign)
 * [Production Stuff](Production)
